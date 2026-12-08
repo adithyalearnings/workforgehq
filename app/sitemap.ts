@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {systems} from '../lib/catalog';export default function sitemap():MetadataRoute.Sitemap{return ['/','/systems','/labs','/workflows','/assessment',...systems.map(s=>'/systems/'+s.slug)].map(p=>({url:'https://workforgehq.io'+p}))}

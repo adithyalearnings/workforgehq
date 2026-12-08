@@ -1,0 +1,3 @@
+import Link from 'next/link';
+export function Shell({children}:{children:React.ReactNode}){return <><header><Link className="brand" href="/">WORKFORGE<b>HQ</b></Link><nav aria-label="Main navigation"><Link href="/#services">Capabilities</Link><Link href="/systems">Systems</Link><Link href="/labs">Forge Labs</Link><Link href="/workflows">Library</Link><Link href="/assessment">Assessment</Link></nav></header><main className="inner">{children}</main><footer><Link href="/">WORKFORGE HQ</Link><span>AI systems. Engineered for business.</span></footer></>}
+export function Flow({steps}:{steps:string[]}){return <ol className="flow-list">{steps.map((step,i)=><li key={step}><small>{String(i+1).padStart(2,'0')}</small>{step}</li>)}</ol>}

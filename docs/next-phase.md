@@ -1,0 +1,3 @@
+# Integration gates
+
+Public catalogue, simulations and assessment are functional without secrets. For a persistent CMS: provision an independent database, define migrations, authenticated administrator roles and server-side authorization; validate against a staging database. For lead capture: add consent, privacy notice, spam controls, rate limits, durable storage and delivery monitoring. Live agents require provider credentials, spending limits and approved actions. Premium products require verified checkout links and fulfillment. Do not commit secrets or reuse another project's production database without authorization.
