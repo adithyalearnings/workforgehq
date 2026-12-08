@@ -1,0 +1,2 @@
+import 'server-only';import {auth} from '@clerk/nextjs/server';import {authConfigured} from './server-db';
+export async function adminAllowed(){if(!authConfigured())return false;try{const {userId}=await auth();return Boolean(userId&&process.env.WORKFORGE_ADMIN_USER_IDS?.split(',').map(x=>x.trim()).includes(userId))}catch{return false}}

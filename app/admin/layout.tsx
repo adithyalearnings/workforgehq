@@ -1,0 +1,1 @@
+import {ClerkProvider} from '@clerk/nextjs';import {authConfigured} from '../../lib/server-db';export const dynamic='force-dynamic';export default function Layout({children}:{children:React.ReactNode}){return authConfigured()?<ClerkProvider>{children}</ClerkProvider>:children}
