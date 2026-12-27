@@ -41,7 +41,7 @@ export default function Page(){
         <p className="eyebrow">SERVICES / WHATSAPP AUTOMATION</p>
         <h1>Send a message.<br/>Skip the admin.</h1>
         <p className="clip-lead">We build WhatsApp assistants that turn everyday messages into organised leads, files and tasks, inside the tools you already use.</p>
-        <div className="actions"><Link className="button" href="/contact">Discuss your workflow ↗</Link><Link className="outline" href="/systems/whatsapp-crm-intake">See the system design ↗</Link></div>
+        <div className="actions"><Link className="button" href="/assessment">Plan your automation ↗</Link><Link className="outline" href="/systems/whatsapp-crm-intake">See the system design ↗</Link></div>
       </div>
       <ChatPreview/>
     </section>
@@ -76,8 +76,8 @@ export default function Page(){
 
     <section className="clip-final">
       <h2>What still gets retyped<br/>from your chats?</h2>
-      <p>Tell us about the messages, the tools and the people involved.</p>
-      <Link className="button" href="/contact">Discuss your workflow ↗</Link>
+      <p>Answer two quick questions and get a suggested starting plan. Nothing is submitted or stored.</p>
+      <Link className="button" href="/assessment">Plan your automation ↗</Link>
     </section>
   </Shell>;
 }
